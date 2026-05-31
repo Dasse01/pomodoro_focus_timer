@@ -1,0 +1,34 @@
+{
+  "name": "뽀모도로 포커스 타이머",
+  "short_name": "뽀모도로",
+  "description": "집중과 휴식을 반복하는 뽀모도로 학습 타이머. 할 일 목록, 학습 통계, 알림, 오프라인 지원.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1C0A0A",
+  "theme_color": "#1C0A0A",
+  "categories": ["productivity", "education", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
